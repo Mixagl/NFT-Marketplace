@@ -1,0 +1,88 @@
+.collection__wrapper {
+  padding: 80px 0;
+}
+
+.collection__title {
+  font-weight: 600;
+  font-size: 38px;
+  line-height: 120%;
+  text-transform: capitalize;
+  color: #fff;
+  margin: 0 0 10px 0;
+}
+
+.collection__description {
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 160%;
+  text-transform: capitalize;
+  margin: 0 0 60px 0;
+}
+
+.collection__list {
+  padding: 0;
+  margin: 0;
+  list-style-type: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 30px;
+}
+
+.collection__gallery-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 330px 100px;
+  gap: 15px;
+}
+
+.collection__gallery-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 20px;
+}
+
+.collection__gallery-img--size-xl {
+  width: 330px;
+  height: 330px;
+  grid-column: span 3;
+}
+
+.collection__gallery-more {
+  background-color: #A259FF;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 160%;
+  text-align: center;
+  text-transform: capitalize;
+}
+
+.collection__gallery-title {
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 140%;
+  text-transform: capitalize;
+  color: #fff;
+  margin: 0 0 10px 0;
+}
+
+.collection__gallery-profile {
+  display: flex;
+  gap: 12px;
+}
+
+.collection__gallery-avatar {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+}
+
+.collection__gallery-name {
+  color: #fff;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 140%;
+}
